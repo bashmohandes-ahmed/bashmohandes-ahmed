@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
 [![Email](https://img.shields.io/badge/Email-ahmed.u.farag@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
 
-**Languages:** 🇪🇬 Arabic (native) · 🇬🇧 English (fluent) · 🇩🇪 German (B1) · 🇫🇷 French (learning)
+**Languages:** 🇪🇬 Arabic (native) · 🇬🇧 English (fluent) · 🇩🇪 German (B2) · 🇫🇷 French (learning)
 
 </div>
 
@@ -40,5 +40,6 @@
 
 Open to freelance projects and internships — remote during the academic term, on-site in summer.
 Reach me at **ahmed.u.farag@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
+
 
 
