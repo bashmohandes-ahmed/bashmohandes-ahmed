@@ -21,7 +21,18 @@ public = user["public_repos"]
 deploys = sum(1 for r in repos if r.get("homepage"))
 since = user["created_at"][:4]
 langs = collections.Counter(r["language"] for r in repos if r.get("language"))
-groups = [("JavaScript / TypeScript", langs["JavaScript"] + langs["TypeScript"], "#f1c40f"),
+# Go is a headline skill (PayLedger is Go-first; Farag Hotel runs Go payment
+# services), so count every repo that actually contains Go, not only repos
+# where Go is the primary language.
+go_repos = langs["Go"]
+for extra in ("Farag-Hotel",):
+    try:
+        if "Go" in get(f"https://api.github.com/repos/{USER}/{extra}/languages"):
+            go_repos += 1
+    except Exception:
+        pass
+groups = [("Go — payment systems & backends", go_repos, "#00add8"),
+          ("JavaScript / TypeScript", langs["JavaScript"] + langs["TypeScript"], "#f1c40f"),
           ("HTML / CSS", langs["HTML"] + langs["CSS"], "#ff6b5e"),
           ("Swift", langs["Swift"], "#c39bd3"),
           ("Python · C++ · C · Java", langs["Python"] + langs["C++"] + langs["C"] + langs["Java"], "#39c5cf")]
@@ -31,18 +42,18 @@ today = datetime.date.today().strftime("%d %b %Y")
 rows = ""
 for i, (name, n, color) in enumerate(groups):
     y = 312 + i * 50
-    w = int(704 * n / top)
+    w = max(64, int(704 * n / top))  # keep small-but-real stacks visible
     rows += (f'<text x="28" y="{y}">{name}</text><text x="732" y="{y}" text-anchor="end">{n} repos</text>'
              f'<rect x="28" y="{y+10}" width="704" height="8" rx="4" fill="#21262d"/>'
              f'<rect x="28" y="{y+10}" width="{w}" height="8" rx="4" fill="{color}"/>')
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<rect width="760" height="560" rx="18" fill="#0d1117"/>
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="610" viewBox="0 0 760 610" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="610" rx="18" fill="#0d1117"/>
 <rect x="28" y="28" width="92" height="92" rx="20" fill="#ffffff"/>
 <g fill="#2bb3a3"><rect x="46" y="46" width="18" height="56"/><rect x="46" y="84" width="36" height="18"/><rect x="82" y="46" width="18" height="18"/><rect x="82" y="84" width="18" height="18"/></g>
 <text x="140" y="66" font-size="36" font-weight="700" fill="#f0f6fc">{user["name"]}</text>
 <text x="140" y="98" font-size="20" fill="#39c5cf">@{USER} ↗</text>
-<text x="140" y="126" font-size="19" fill="#8b949e">Software Engineer · open to hire</text>
+<text x="140" y="126" font-size="19" fill="#8b949e">Software Engineer · Go · Cloud · open to hire</text>
 <rect x="28" y="150" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
 <rect x="270" y="150" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
 <rect x="512" y="150" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
@@ -54,7 +65,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewB
 <text x="622" y="232" font-size="17" fill="#8b949e" text-anchor="middle">on GitHub</text>
 <text x="622" y="256" font-size="17" fill="#8b949e" text-anchor="middle">since</text>
 <g font-size="18" fill="#8b949e">{rows}</g>
-<text x="28" y="532" font-size="16" fill="#6e7681">GitHub snapshot · {today} · auto-updated daily</text>
+<text x="28" y="582" font-size="16" fill="#6e7681">GitHub snapshot · {today} · auto-updated daily</text>
 </svg>'''
 open("card.svg", "w").write(svg)
 print(public, deploys, since, groups)
