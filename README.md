@@ -3,6 +3,7 @@
 <a href="https://bashmohandes-ahmed.github.io/"><img src="https://raw.githubusercontent.com/bashmohandes-ahmed/bashmohandes-ahmed/main/card.svg?v=202612211316" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmed.github.io/)
+[![Freelancer](https://img.shields.io/badge/Freelancer-Hire_me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/AhmedFarag123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
 [![Email](https://img.shields.io/badge/Email-ahmed.u.farag@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
 
@@ -12,11 +13,32 @@
 
 ---
 
+## ⭐ Featured projects
+
+### 🏨 [Farag Hotel](https://github.com/bashmohandes-ahmed/Farag-Hotel) — luxury hotel platform
+World-class hotel booking platform: **3,800+ files**, **79 languages**, room photos/floors/features, gym/spa/pool, full-board dining, loyalty programme. Polyglot stack — TypeScript, Python/FastAPI, Go, Rust, SQL.
+**▶ [Live demo](https://bashmohandes-ahmed.github.io/demos/Farag-Hotel/)**
+
+### 🚗 [The Cars Game](https://bashmohandes-ahmed.github.io/neon-city-drive/) — 3D open-city driving game
+Drive a Mercedes-style luxury sedan through a sunny palm-lined city: get out and walk, drive any car, police officers and chases, shops and restaurants, boats you can sail, swimming, and a full airport with planes you can fly. Built with Three.js.
+**▶ [Play it live](https://bashmohandes-ahmed.github.io/neon-city-drive/)**
+
+### 🎓 [CampusCore](https://bashmohandes-ahmed.github.io/demos/student-system/) — university student information system
+Stanford/MIT-style academic portal with role-based access (Registrar Office, Department Control, Faculty), faculty directory, grades/GPA, attendance, audit log, CSV import/export, Arabic/English.
+**▶ [Live demo](https://bashmohandes-ahmed.github.io/demos/student-system/)**
+
+### 🔨 Currently building (daily, in development)
+- **[PulseMesh](https://github.com/bashmohandes-ahmed/pulsemesh)** — distributed real-time telemetry & observability platform (Python/FastAPI), built in daily increments
+- **[PayLedger](https://github.com/bashmohandes-ahmed/payledger)** — double-entry payment ledger engine in Go, built in daily increments
+
+---
+
 ## 🚀 What I do
 
 - **Web apps & dashboards** — full-stack products with live deployments
 - **Cloud & DevOps** — AWS architecture (NTI/AWS trained), Google Cloud, REST APIs
 - **AI-powered software** — ML APIs and AI features in production apps
+- **Games & interactive 3D** — browser games with Three.js/WebGL
 - **Telecom** — RAN/RF (2G–5G), drive testing, fiber optics (Telecom Egypt, Netnova)
 
 ## 💼 Experience
@@ -39,7 +61,4 @@
 ## 📫 Work with me
 
 Open to freelance projects and internships — remote during the academic term, on-site in summer.
-Reach me at **ahmed.u.farag@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
-
-
-
+Hire me on [Freelancer](https://www.freelancer.com/u/AhmedFarag123), see my [portfolio](https://bashmohandes-ahmed.github.io/), or reach me at **ahmed.u.farag@gmail.com** / [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
