@@ -7,9 +7,25 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
 [![Email](https://img.shields.io/badge/Email-ahmed.u.farag@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
 
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/bashmohandes-ahmed/payledger)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/bashmohandes-ahmed/pulsemesh)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/bashmohandes-ahmed/Farag-Hotel)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://bashmohandes-ahmed.github.io/)
+
 **Languages:** 🇪🇬 Arabic (native) · 🇬🇧 English (fluent) · 🇩🇪 German (B2) · 🇫🇷 French (learning)
 
 </div>
+
+---
+
+## 🛠 Tech stack
+
+- **Go** — payment systems and backend services: [PayLedger](https://github.com/bashmohandes-ahmed/payledger), a double-entry payment ledger engine with idempotency keys, integer minor units and a concurrency-safe core
+- **Python / FastAPI** — APIs, AI features and distributed services ([PulseMesh](https://github.com/bashmohandes-ahmed/pulsemesh))
+- **TypeScript / JavaScript** — full-stack web apps, dashboards and interactive 3D
+- **Cloud & DevOps** — AWS, Google Cloud, REST APIs, Docker, Linux, Git
+- **Data** — SQL, multi-currency account scoping, append-only journals
+- **Telecom** — RAN/RF (2G–5G), drive testing/TEMS, fiber optics, OTDR
 
 ---
 
