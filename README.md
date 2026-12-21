@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://bashmohandes-ahmed.github.io/"><img src="./card.svg" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
+<a href="https://bashmohandes-ahmed.github.io/"><img src="https://raw.githubusercontent.com/bashmohandes-ahmed/bashmohandes-ahmed/main/card.svg?v=202612211555" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmed.github.io/)
 [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/AhmedFarag123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
-[![Email](https://img.shields.io/badge/Email-ahmed.u.farag@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
+[![Email](https://img.shields.io/badge/email-ahmed.u.farag@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/bashmohandes-ahmed/payledger)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/bashmohandes-ahmed/pulsemesh)
