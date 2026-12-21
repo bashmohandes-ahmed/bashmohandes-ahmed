@@ -58,3 +58,13 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewB
 </svg>'''
 open("card.svg", "w").write(svg)
 print(public, deploys, since, groups)
+
+# Cache-bust the README image URL so GitHub's image proxy serves fresh data.
+import re
+try:
+    readme = open("README.md").read()
+    stamp = datetime.datetime.utcnow().strftime("%Y%m%d%H%M")
+    readme = re.sub(r"card\.svg(\?v=\d+)?", f"card.svg?v={stamp}", readme)
+    open("README.md", "w").write(readme)
+except FileNotFoundError:
+    pass
