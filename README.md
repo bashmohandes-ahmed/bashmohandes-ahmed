@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://bashmohandes-ahmed.github.io/"><img src="https://raw.githubusercontent.com/bashmohandes-ahmed/bashmohandes-ahmed/main/card.svg" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
+<a href="https://bashmohandes-ahmed.github.io/"><img src="https://raw.githubusercontent.com/bashmohandes-ahmed/bashmohandes-ahmed/main/card.svg?v=202612211316" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmed.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
