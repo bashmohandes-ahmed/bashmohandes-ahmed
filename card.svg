@@ -11,13 +11,13 @@
 <rect x="28" y="204" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
 <rect x="270" y="204" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
 <rect x="512" y="204" width="220" height="118" rx="14" fill="#161b22" stroke="#30363d"/>
-<text x="138" y="259" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="middle">62</text>
+<text x="138" y="259" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="middle">60</text>
 <text x="138" y="294" font-size="17" fill="#8b949e" text-anchor="middle">public repos</text>
-<text x="380" y="259" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="middle">15</text>
+<text x="380" y="259" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="middle">18</text>
 <text x="380" y="294" font-size="17" fill="#8b949e" text-anchor="middle">live deploys</text>
 <text x="622" y="259" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="middle">2024</text>
 <text x="622" y="286" font-size="17" fill="#8b949e" text-anchor="middle">on GitHub</text>
 <text x="622" y="310" font-size="17" fill="#8b949e" text-anchor="middle">since</text>
-<g font-size="18" fill="#8b949e"><text x="28" y="366">JavaScript / TypeScript</text><text x="732" y="366" text-anchor="end">14 repos</text><rect x="28" y="376" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="376" width="704" height="8" rx="4" fill="#f1c40f"/><text x="28" y="416">HTML / CSS</text><text x="732" y="416" text-anchor="end">13 repos</text><rect x="28" y="426" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="426" width="653" height="8" rx="4" fill="#ff6b5e"/><text x="28" y="466">Swift</text><text x="732" y="466" text-anchor="end">6 repos</text><rect x="28" y="476" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="476" width="301" height="8" rx="4" fill="#c39bd3"/><text x="28" y="516">Go · Python · C++ · C · Java</text><text x="732" y="516" text-anchor="end">13 repos</text><rect x="28" y="526" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="526" width="653" height="8" rx="4" fill="#00add8"/></g>
-<text x="28" y="636" font-size="16" fill="#6e7681">GitHub snapshot · 21 Dec 2026 · auto-updated daily</text>
+<g font-size="18" fill="#8b949e"><text x="28" y="366">JavaScript / TypeScript</text><text x="732" y="366" text-anchor="end">14 repos</text><rect x="28" y="376" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="376" width="704" height="8" rx="4" fill="#f1c40f"/><text x="28" y="416">HTML / CSS</text><text x="732" y="416" text-anchor="end">11 repos</text><rect x="28" y="426" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="426" width="553" height="8" rx="4" fill="#ff6b5e"/><text x="28" y="466">Swift</text><text x="732" y="466" text-anchor="end">6 repos</text><rect x="28" y="476" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="476" width="301" height="8" rx="4" fill="#c39bd3"/><text x="28" y="516">Go · Python · C++ · C · Java</text><text x="732" y="516" text-anchor="end">13 repos</text><rect x="28" y="526" width="704" height="8" rx="4" fill="#21262d"/><rect x="28" y="526" width="653" height="8" rx="4" fill="#00add8"/></g>
+<text x="28" y="636" font-size="16" fill="#6e7681">GitHub snapshot · 22 Dec 2026 · auto-updated daily</text>
 </svg>
