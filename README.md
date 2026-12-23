@@ -1,6 +1,31 @@
+<!-- profile-card:start -->
 <div align="center">
 
-<a href="https://bashmohandes-ahmedgithubio.vercel.app"><img src="./card.svg" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
+`🔴 🟡 🟢  github.com/bashmohandes-ahmed`
+
+## [Ahmed Farag ↗](https://bashmohandes-ahmedgithubio.vercel.app)
+
+**Software Engineer** · Go · Cloud · Telecom — 🟢 open to hire
+
+[`@bashmohandes-ahmed`](https://github.com/bashmohandes-ahmed) · Mansoura / Cairo, Egypt
+
+| [**66**](https://bashmohandes-ahmedgithubio.vercel.app) | [**21**](https://bashmohandes-ahmedgithubio.vercel.app) | [**24**](https://github.com/bashmohandes-ahmed?tab=followers) | **2024** |
+|:---:|:---:|:---:|:---:|
+| `public repos` | `live deploys` | `followers` | `on GitHub since` |
+
+| stack | | |
+|:---|:---|---:|
+| 🟩 `Go · Python · C++ · C · Java` | `███████░░░` | **14** repos |
+| 🟦 `JavaScript / TypeScript` | `███████░░░` | **14** repos |
+| 🟨 `HTML / CSS` | `██████████` | **19** repos |
+| 🟪 `Swift` | `███░░░░░░░` | **6** repos |
+
+<sub><code>GitHub snapshot · 23 Dec 2026 · auto-updated daily · click the name for the portfolio</code></sub>
+
+</div>
+<!-- profile-card:end -->
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmedgithubio.vercel.app)
 [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/AhmedFarag123)
