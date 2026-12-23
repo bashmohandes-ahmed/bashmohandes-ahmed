@@ -33,15 +33,15 @@
 
 ### 🏨 [Farag Hotel](https://github.com/bashmohandes-ahmed/Farag-Hotel) — luxury hotel platform
 World-class hotel booking platform: **3,800+ files**, **79 languages**, room photos/floors/features, gym/spa/pool, full-board dining, loyalty programme. Polyglot stack — TypeScript, Python/FastAPI, Go, Rust, SQL.
-**▶ [Live demo](https://bashmohandes-ahmedgithubio.vercel.appdemos/Farag-Hotel/)**
+**▶ [Live demo](https://bashmohandes-ahmed.github.io/Farag-Hotel/)**
 
-### 🚗 [The Cars Game](https://bashmohandes-ahmedgithubio.vercel.appneon-city-drive/) — 3D open-city driving game
+### 🚗 [The Cars Game](https://bashmohandes-ahmed.github.io/neon-city-drive/) — 3D open-city driving game
 Drive a Mercedes-style luxury sedan through a sunny palm-lined city: get out and walk, drive any car, police officers and chases, shops and restaurants, boats you can sail, swimming, and a full airport with planes you can fly. Built with Three.js.
-**▶ [Play it live](https://bashmohandes-ahmedgithubio.vercel.appneon-city-drive/)**
+**▶ [Play it live](https://bashmohandes-ahmed.github.io/neon-city-drive/)**
 
-### 🎓 [CampusCore](https://bashmohandes-ahmedgithubio.vercel.appdemos/student-system/) — university student information system
+### 🎓 [CampusCore](https://bashmohandes-ahmed.github.io/demos/student-system/) — university student information system
 Stanford/MIT-style academic portal with role-based access (Registrar Office, Department Control, Faculty), faculty directory, grades/GPA, attendance, audit log, CSV import/export, Arabic/English.
-**▶ [Live demo](https://bashmohandes-ahmedgithubio.vercel.appdemos/student-system/)**
+**▶ [Live demo](https://bashmohandes-ahmed.github.io/demos/student-system/)**
 
 ### 🔨 Currently building (daily, in development)
 - **[PulseMesh](https://github.com/bashmohandes-ahmed/pulsemesh)** — distributed real-time telemetry & observability platform (Python/FastAPI), built in daily increments
