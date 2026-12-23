@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://bashmohandes-ahmed.github.io/"><img src="https://raw.githubusercontent.com/bashmohandes-ahmed/bashmohandes-ahmed/main/card.svg?v=202612211555" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
+<a href="https://bashmohandes-ahmedgithubio.vercel.app"><img src="./card.svg" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmed.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmedgithubio.vercel.app)
 [![Freelancer](https://img.shields.io/badge/Freelancer-Hire_me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/AhmedFarag123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
 [![Email](https://img.shields.io/badge/email-ahmed.u.farag@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
@@ -10,7 +10,7 @@
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/bashmohandes-ahmed/payledger)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/bashmohandes-ahmed/pulsemesh)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/bashmohandes-ahmed/Farag-Hotel)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://bashmohandes-ahmed.github.io/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://bashmohandes-ahmedgithubio.vercel.app)
 
 **Languages:** 🇪🇬 Arabic (native) · 🇬🇧 English (fluent) · 🇩🇪 German (B2) · 🇫🇷 French (learning)
 
@@ -33,15 +33,15 @@
 
 ### 🏨 [Farag Hotel](https://github.com/bashmohandes-ahmed/Farag-Hotel) — luxury hotel platform
 World-class hotel booking platform: **3,800+ files**, **79 languages**, room photos/floors/features, gym/spa/pool, full-board dining, loyalty programme. Polyglot stack — TypeScript, Python/FastAPI, Go, Rust, SQL.
-**▶ [Live demo](https://bashmohandes-ahmed.github.io/demos/Farag-Hotel/)**
+**▶ [Live demo](https://bashmohandes-ahmedgithubio.vercel.appdemos/Farag-Hotel/)**
 
-### 🚗 [The Cars Game](https://bashmohandes-ahmed.github.io/neon-city-drive/) — 3D open-city driving game
+### 🚗 [The Cars Game](https://bashmohandes-ahmedgithubio.vercel.appneon-city-drive/) — 3D open-city driving game
 Drive a Mercedes-style luxury sedan through a sunny palm-lined city: get out and walk, drive any car, police officers and chases, shops and restaurants, boats you can sail, swimming, and a full airport with planes you can fly. Built with Three.js.
-**▶ [Play it live](https://bashmohandes-ahmed.github.io/neon-city-drive/)**
+**▶ [Play it live](https://bashmohandes-ahmedgithubio.vercel.appneon-city-drive/)**
 
-### 🎓 [CampusCore](https://bashmohandes-ahmed.github.io/demos/student-system/) — university student information system
+### 🎓 [CampusCore](https://bashmohandes-ahmedgithubio.vercel.appdemos/student-system/) — university student information system
 Stanford/MIT-style academic portal with role-based access (Registrar Office, Department Control, Faculty), faculty directory, grades/GPA, attendance, audit log, CSV import/export, Arabic/English.
-**▶ [Live demo](https://bashmohandes-ahmed.github.io/demos/student-system/)**
+**▶ [Live demo](https://bashmohandes-ahmedgithubio.vercel.appdemos/student-system/)**
 
 ### 🔨 Currently building (daily, in development)
 - **[PulseMesh](https://github.com/bashmohandes-ahmed/pulsemesh)** — distributed real-time telemetry & observability platform (Python/FastAPI), built in daily increments
@@ -77,4 +77,4 @@ Stanford/MIT-style academic portal with role-based access (Registrar Office, Dep
 ## 📫 Work with me
 
 Open to freelance projects and internships — remote during the academic term, on-site in summer.
-Hire me on [Freelancer](https://www.freelancer.com/u/AhmedFarag123), see my [portfolio](https://bashmohandes-ahmed.github.io/), or reach me at **ahmed.u.farag@gmail.com** / [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
+Hire me on [Freelancer](https://www.freelancer.com/u/AhmedFarag123), see my [portfolio](https://bashmohandes-ahmedgithubio.vercel.app), or reach me at **ahmed.u.farag@gmail.com** / [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
