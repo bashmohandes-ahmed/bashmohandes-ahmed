@@ -35,6 +35,8 @@
 World-class hotel booking platform: **3,800+ files**, **79 languages**, room photos/floors/features, gym/spa/pool, full-board dining, loyalty programme. Polyglot stack — TypeScript, Python/FastAPI, Go, Rust, SQL.
 **▶ [Live demo](https://bashmohandes-ahmed.github.io/Farag-Hotel/)**
 
+> 💰 **Farag Hotel licence for sale:** $499 single hotel · $1,499 multi-property · $4,999 exclusive (negotiable) — [licence offer](https://github.com/bashmohandes-ahmed/Farag-Hotel/blob/main/LICENSE_FOR_SALE.md) · [live demo](https://bashmohandes-ahmed.github.io/Farag-Hotel/)
+
 ### 🚗 [The Cars Game](https://bashmohandes-ahmed.github.io/neon-city-drive/) — 3D open-city driving game
 Drive a Mercedes-style luxury sedan through a sunny palm-lined city: get out and walk, drive any car, police officers and chases, shops and restaurants, boats you can sail, swimming, and a full airport with planes you can fly. Built with Three.js.
 **▶ [Play it live](https://bashmohandes-ahmed.github.io/neon-city-drive/)**
