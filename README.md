@@ -9,7 +9,7 @@
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/bashmohandes-ahmed/payledger)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/bashmohandes-ahmed/pulsemesh)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/bashmohandes-ahmed/Farag-Hotel)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://farag-hotel.vercel.app)
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://bashmohandes-ahmedgithubio.vercel.app)
 
 **Languages:** 🇪🇬 Arabic (native) · 🇬🇧 English (fluent) · 🇩🇪 German (B2) · 🇫🇷 French (learning)
@@ -31,11 +31,11 @@
 
 ## ⭐ Featured projects
 
-### 🏨 [Farag Hotel](https://github.com/bashmohandes-ahmed/Farag-Hotel) — luxury hotel platform
+### 🏨 [Farag Hotel](https://farag-hotel.vercel.app) — luxury hotel platform
 World-class hotel booking platform: **3,800+ files**, **79 languages**, room photos/floors/features, gym/spa/pool, full-board dining, loyalty programme. Polyglot stack — TypeScript, Python/FastAPI, Go, Rust, SQL.
-**▶ [Live demo](https://bashmohandes-ahmed.github.io/Farag-Hotel/)**
+**▶ [Live demo](https://farag-hotel.vercel.app)**
 
-> 💰 **Farag Hotel licence for sale:** $499 single hotel · $1,499 multi-property · $4,999 exclusive (negotiable) — [licence offer](https://github.com/bashmohandes-ahmed/Farag-Hotel/blob/main/LICENSE_FOR_SALE.md) · [live demo](https://bashmohandes-ahmed.github.io/Farag-Hotel/)
+> 💰 **Farag Hotel licence for sale:** $499 single hotel · $1,499 multi-property · $4,999 exclusive (negotiable) — [live demo on Vercel](https://farag-hotel.vercel.app) · source code is private, delivered under licence after purchase — email ahmed.u.farag@gmail.com
 
 ### 🚗 [The Cars Game](https://bashmohandes-ahmed.github.io/neon-city-drive/) — 3D open-city driving game
 Drive a Mercedes-style luxury sedan through a sunny palm-lined city: get out and walk, drive any car, police officers and chases, shops and restaurants, boats you can sail, swimming, and a full airport with planes you can fly. Built with Three.js.
