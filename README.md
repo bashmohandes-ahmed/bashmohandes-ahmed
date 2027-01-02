@@ -3,7 +3,6 @@
 <a href="https://bashmohandes-ahmedgithubio.vercel.app"><img src="./card.svg" alt="Ahmed Farag — Software Engineer, open to hire" width="760"></a>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-bashmohandes--ahmed.github.io-2ea44f?style=for-the-badge)](https://bashmohandes-ahmedgithubio.vercel.app)
-[![Freelancer](https://img.shields.io/badge/Freelancer-Hire_me-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/AhmedFarag123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--f-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-f-208266329/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-bashmohandes--ahmed-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/bashmohandes-ahmed/)
 [![Email](https://img.shields.io/badge/email-ahmed.u.farag@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmed.u.farag@gmail.com)
@@ -97,4 +96,4 @@ Stanford/MIT-style academic portal with role-based access (Registrar Office, Dep
 ## 📫 Work with me
 
 Open to freelance projects and internships — remote during the academic term, on-site in summer.
-Hire me on [Freelancer](https://www.freelancer.com/u/AhmedFarag123), see my [portfolio](https://bashmohandes-ahmedgithubio.vercel.app), or reach me at **ahmed.u.farag@gmail.com** / [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
+See my [portfolio](https://bashmohandes-ahmedgithubio.vercel.app), or reach me at **ahmed.u.farag@gmail.com** / [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/).
