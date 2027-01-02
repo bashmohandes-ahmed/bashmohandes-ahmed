@@ -62,9 +62,9 @@ Stanford/MIT-style academic portal with role-based access (Registrar Office, Dep
 
 ## 🤝 Open source contributions
 
-**6 merged** — [esploro-group/regllm #128](https://github.com/esploro-group/regllm/pull/128), [#180](https://github.com/esploro-group/regllm/pull/180) and [#266](https://github.com/esploro-group/regllm/pull/266) (leakage-safe crosswalk splits), [agentest #1285](https://github.com/srpadmanabhuni/agentest/pull/1285) and [#1451](https://github.com/srpadmanabhuni/agentest/pull/1451) (verdict semantics), and the [Esploro talent page #217](https://github.com/esploro-group/regllm/pull/217).
+**7 merged** — [esploro-group/regllm #128](https://github.com/esploro-group/regllm/pull/128), [#180](https://github.com/esploro-group/regllm/pull/180) and [#266](https://github.com/esploro-group/regllm/pull/266) (leakage-safe crosswalk splits), [agentest #1285](https://github.com/srpadmanabhuni/agentest/pull/1285), [#1451](https://github.com/srpadmanabhuni/agentest/pull/1451) and [#1535](https://github.com/srpadmanabhuni/agentest/pull/1535) (verdict semantics and T5 trace pairs; co-maintainer for verdict/T5), and the [Esploro talent page #217](https://github.com/esploro-group/talent/pull/217).
 
-**Under review** — [microsoft/Olive #2838](https://github.com/microsoft/Olive/pull/2838), [microsoft/mcp-for-beginners #1407](https://github.com/microsoft/mcp-for-beginners/pull/1407), [vercel/ai #26825](https://github.com/vercel/ai/pull/26825), [apple/swift-configuration #256](https://github.com/apple/swift-configuration/pull/256), and Google contributions to release-please, gson and gapic-generator-php.
+**Under review** — [google/gson #3247](https://github.com/google/gson/pull/3247), [microsoft/Olive #2838](https://github.com/microsoft/Olive/pull/2838), [microsoft/mcp-for-beginners #1407](https://github.com/microsoft/mcp-for-beginners/pull/1407), [vercel/ai #26825](https://github.com/vercel/ai/pull/26825), [apple/swift-configuration #256](https://github.com/apple/swift-configuration/pull/256), [sabtain05/engo #25](https://github.com/sabtain05/engo/pull/25), [AnjalLLL/localgate #250](https://github.com/AnjalLLL/localgate/pull/250), and Google contributions to release-please and gapic-generator-php.
 
 ---
 
