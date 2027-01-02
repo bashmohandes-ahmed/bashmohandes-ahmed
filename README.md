@@ -81,7 +81,7 @@ Stanford/MIT-style academic portal with role-based access (Registrar Office, Dep
 - **Telecom Engineer Trainee — Netnova** (May 2026–Dec 2026): 2G–5G RAN, drive testing/TEMS, RF optimization, network KPIs
 - **Telecommunications Engineer Trainee — Telecom Egypt** (Aug 2026): fiber optics, splicing, OTDR, SDH, DWDM
 - **Cloud Solutions Architect Intern — NTI** (Aug–Sep 2026): 120-hour AWS program with ITIDA, cloud security, microservices/serverless
-- **Software Engineer — Google Build with AI: Masr Edition / ITI** (Apr–Jun 2026): AI apps, ML APIs, Google Cloud backends
+- **Software Engineer — Google Build with AI: Masr Edition / ITI** (Apr–May 2026): AI apps, ML APIs, Google Cloud backends
 - **Software Engineer — RWA** (Aug 2025–Jan 2026): AI solutions, risk assessment, database-leak prevention
 - **Cybersecurity Intern — British University in Egypt** (Aug–Sep 2025): penetration testing, vulnerability assessment
 - **Software Engineer — FORMULA MNU** (Nov 2024–Aug 2025): autonomous team software, testing, mentoring
